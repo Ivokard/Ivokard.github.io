@@ -49,7 +49,7 @@ const IntroSection = () => {
             <FaGithub size={24} />
           </a>
           <a
-            href="mailto:saulespanaara3@gmail.com"
+            href="mailto:ivokardmusic@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-white text-black p-3 rounded-full hover:bg-gray-300 transition"
